@@ -21,7 +21,7 @@ This policy covers:
 * Security issues in this repository (e.g., accidentally committed secrets,
   vulnerable dependencies).
 
-For general community behavior concerns, please refer to
+For general conduct concerns, please refer to
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
-Thank you for helping us keep the JOCRAY community safe and bright!
+Thank you for helping us keep the JOCRAY projects and infrastructure safe and reliable!

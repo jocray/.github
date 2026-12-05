@@ -1,6 +1,6 @@
 <h1 align="center">JOCRAY</h1>
 
-<p align="center"><em>GG WP — just beginning</em></p>
+<p align="center"><em>Parent IT laboratory for independent projects</em></p>
 
 <p align="center">
   <img src="./image/jocray_banner_en.png" alt="JOCRAY" width="100%">
@@ -12,12 +12,12 @@
   </a>
 </p>
 
-Welcome to the official platform of the independent digital media outlet **JOCRAY**. We operate within the gaming industry, creating projects that bring joy—not just to us, but to gamers all around the world. Join our community, and let’s make the world of gaming even brighter together!
+Welcome to the official page of **JOCRAY**, a parent IT laboratory. We act as the core structure behind a portfolio of independent projects, providing the foundation, infrastructure, and support they need to grow. Our focus is on building and sustaining technology products and services under one roof.
 
 ## Contact
 
-For collaboration, media relations and partnerships: [feedback form](https://jocray.ru/feedback)
+For collaboration and partnership inquiries: [feedback form](https://jocray.ru/feedback)
 
 ---
 
-<p align="center"><sub>© 2026 JOCRAY Media. All rights reserved.</sub></p>
+<p align="center"><sub>© 2026 JOCRAY Lab. All rights reserved.</sub></p>

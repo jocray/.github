@@ -1,6 +1,6 @@
 # JOCRAY Brand Colors
 
-This directory contains the official color palette for the JOCRAY brand. Our visual identity relies on distinct shades that reflect our vibrant gaming and media community.
+This directory contains the official color palette for the JOCRAY brand. Our visual identity relies on distinct shades that reflect our clear and focused technology approach.
 
 ## Palette Overview
 

@@ -1,6 +1,6 @@
 # JOCRAY Brand Logotypes
 
-This folder contains the official logos and brand identity elements for the media resource JOCRAY. These materials define the visual appearance of our brand on social media.
+This folder contains the official logos and brand identity elements for the JOCRAY IT laboratory. These materials define the visual appearance of our brand across projects and platforms.
 
 ## Visual Showcase
 
@@ -16,7 +16,7 @@ This folder contains the official logos and brand identity elements for the medi
   brand name needs to be clean and prominent.
 - **Combined (`jocray_symbol_text.png`)**: The primary combination of our
   symbol and text, recommended for banners, official documents, and main
-  stream overlays.
+  project pages.
 
 All varieties are available in the `eps/`, `pdf/`, `png/`, and `svg/`
 subdirectories of `JOCRAY_logotype/`.
@@ -55,8 +55,7 @@ logotype element itself.
 
 Do not stretch, skew, rotate, recolor, add shadows or outlines, or rebuild the
 logotype from the typeface. Only the files provided in this directory may be
-used. The symbol, wordmark, and combined logotype are not interchangeable —
-choose the variety appropriate to the context.
+used. The symbol, wordmark, and combined logotype are not interchangeable — choose the variety appropriate to the context.
 
 ## Usage and Licensing
 

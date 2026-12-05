@@ -1,6 +1,6 @@
 # JOCRAY Brand Typography
 
-Typography plays a critical role in the JOCRAY visual identity. This directory contains our custom/signature typeface family used across all digital products, overlays, and marketing materials.
+Typography plays a critical role in the JOCRAY visual identity. This directory contains our signature typeface family used across all digital products, interfaces, and project materials.
 
 ## Font Family: JOCRAY
 

@@ -1,6 +1,6 @@
 # JOCRAY Brand & Design Identity System
 
-Welcome to the central repository for **JOCRAY** brand assets, design tokens, and media guidelines. This repository serves as the single source of truth for our visual identity.
+Welcome to the central repository for **JOCRAY** brand assets, design tokens, and identity guidelines. This repository serves as the single source of truth for our visual identity across all projects held by the JOCRAY IT laboratory.
 
 ## Repository Navigation
 

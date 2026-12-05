@@ -1,7 +1,3 @@
-<h1 align="center">JOCRAY</h1>
-
-<p align="center"><em>Parent IT laboratory for independent projects</em></p>
-
 <p align="center">
   <img src="./image/jocray_banner_en.png" alt="JOCRAY" width="100%">
 </p>

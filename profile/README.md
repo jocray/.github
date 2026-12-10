@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./image/jocray_banner_en.png" alt="JOCRAY" width="100%">
+  <img src="./image/JOCRAY-Outro.gif" alt="JOCRAY" width="100%">
 </p>
 
 <p align="center">

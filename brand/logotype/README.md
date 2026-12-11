@@ -10,26 +10,19 @@ This folder contains the official logos and brand identity elements for the JOCR
 
 ## Asset Varieties
 
-- **Symbol (`jocray_symbol.png`)**: Our standalone brand icon, perfect for
-  profile pictures, favicons, and compact spaces.
-- **Text (`jocray_text.png`)**: The stylized "JOCRAY" wordmark used when the
-  brand name needs to be clean and prominent.
-- **Combined (`jocray_symbol_text.png`)**: The primary combination of our
-  symbol and text, recommended for banners, official documents, and main
-  project pages.
+- **Symbol (`jocray_symbol.png`)**: Our standalone brand icon, perfect for profile pictures, favicons, and compact spaces.
+- **Text (`jocray_text.png`)**: The stylized “JOCRAY” wordmark used when the brand name needs to be clean and prominent.
+- **Combined (`jocray_symbol_text.png`)**: The primary combination of our symbol and text, recommended for banners, official documents, and main project pages.
 
-All varieties are available in the `eps/`, `pdf/`, `png/`, and `svg/`
-subdirectories of `JOCRAY-logotype/`.
+All varieties are available in the `eps/`, `pdf/`, `png/`, and `svg/` subdirectories of `JOCRAY-logotype/`.
 
 ## Usage Rules
 
-These rules apply to all varieties of the logotype. They are referenced by
-section 3 ("Brand Integrity") of the [LICENSE](LICENSE) file.
+These rules apply to all varieties of the logotype. They are referenced by section 3 (“Brand Integrity”) of the [LICENSE](LICENSE) file.
 
 ### Clear Space
 
-Maintain a minimum clear space equal to **0.5× the height of the symbol** on
-all sides of any logotype. No text, graphics, or edges may enter this zone.
+Maintain a minimum clear space equal to **0.5× the height of the symbol** on all sides of any logotype. No text, graphics, or edges may enter this zone.
 
 ### Minimum Size
 
@@ -47,17 +40,12 @@ Below these sizes the logotype loses legibility and must not be used.
 - JOCRAY Green (`#107c10`)
 - JOCRAY Black (`#101010`)
 
-Do not place logotypes on busy imagery or on backgrounds with insufficient
-contrast. Do not place a logotype on a background of the same color as the
-logotype element itself.
+Do not place logotypes on busy imagery or on backgrounds with insufficient contrast. Do not place a logotype on a background of the same color as the logotype element itself.
 
 ### Prohibited Modifications
 
-Do not stretch, skew, rotate, recolor, add shadows or outlines, or rebuild the
-logotype from the typeface. Only the files provided in this directory may be
-used. The symbol, wordmark, and combined logotype are not interchangeable — choose the variety appropriate to the context.
+Do not stretch, skew, rotate, recolor, add shadows or outlines, or rebuild the logotype from the typeface. Only the files provided in this directory may be used. The symbol, wordmark, and combined logotype are not interchangeable — choose the variety appropriate to the context.
 
-## Usage and Licensing
+## Licensing
 
-All logo assets in this folder are protected. Usage is strictly governed by the
-End-User License Agreement found in the [LICENSE](LICENSE) file.
+All logo assets in this folder are protected. Usage is strictly governed by the End-User License Agreement found in the [LICENSE](LICENSE) file.

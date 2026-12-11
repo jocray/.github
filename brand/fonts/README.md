@@ -5,6 +5,7 @@ Typography plays a critical role in the JOCRAY visual identity. This directory c
 ## Font Family: JOCRAY
 
 We use two primary typefaces to create a clear yet expressive visual hierarchy:
+
 - **JOCRAY Regular**: optimized for high readability in text blocks, descriptions, and user interfaces.
 - **JOCRAY Bold**: designed for headings and for presenting key information that requires special attention.
 
@@ -21,4 +22,5 @@ We use two primary typefaces to create a clear yet expressive visual hierarchy:
 - `JOCRAY-illustration/`: Includes visual previews and examples of the typography in action for both English (EN) and Russian (RU) locales.
 
 ## Licensing
-Please refer to the [LICENSE](LICENSE) file in this directory for Open Font License (OFL) details before using these assets.
+
+Please refer to the [LICENSE](LICENSE) file in this directory for SIL Open Font License (OFL) details before using these assets.

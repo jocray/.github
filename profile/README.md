@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://jocray.ru">
-    <img src="https://img.shields.io/badge/JOCRAY-10C710?style=for-the-badge&logo=googlechrome&logoColor=white" alt="JOCRAY">
+    <img src="https://img.shields.io/badge/JOCRAY-107С10?style=for-the-badge&logo=googlechrome&logoColor=white" alt="JOCRAY">
   </a>
 </p>
 

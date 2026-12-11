@@ -12,7 +12,7 @@ Welcome to the official page of **JOCRAY**, a parent IT laboratory. We act as th
 
 ## Contact
 
-For collaboration and partnership inquiries: [feedback form](https://jocray.ru/feedback)
+For collaboration and partnership inquiries: [feedback form](https://jocray.ru/feedback).
 
 ---
 

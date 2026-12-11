@@ -10,8 +10,8 @@ Instead, report it privately through our official feedback form at **[jocray.ru/
 
 This policy applies to all public repositories and assets maintained by **JOCRAY Lab**, including:
 
-* The JOCRAY website, APIs, and underlying infrastructure.
-* Source code, dependencies, and secrets across JOCRAY Lab repositories.
-* Unauthorized or misleading use of JOCRAY brand assets (governed by the brand licenses in the [JOCRAY Identity Repository](https://github.com/jocray/.github)).
+- The JOCRAY website, APIs, and underlying infrastructure.
+- Source code, dependencies, and secrets across JOCRAY Lab repositories.
+- Unauthorized or misleading use of JOCRAY brand assets (governed by the brand licenses in the [JOCRAY Identity Repository](https://github.com/jocray/.github)).
 
 Thank you for helping us keep JOCRAY projects safe and reliable!
